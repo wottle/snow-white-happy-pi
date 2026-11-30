@@ -78,12 +78,10 @@ These are impressions, not benchmark scores.
 ## Not verified
 
 - **Panel and controller.** The kit is linked above. The shim sizes used in this build and the controller's scaling behaviour at 1024 × 768 are still undocumented.
-- **Thermal and power.** `throttled=0x0` was read during light use only. There is no sustained-load test with the case closed, and the 5 V supply module has not been checked against a heavy load. Pi 5 cooler clearance is still unchecked (see `KNOWN_ISSUES.md`).
+- **Thermal and power.** `throttled=0x0` was read during light use only. There is no sustained-load test with the case closed, and the 5 V supply module has not been checked against a heavy load. 
 - **Speedometer.** A guest disk image includes Speedometer 4.02, but no scores were obtained. The one run, driven with synthetic mouse input, left the guest unresponsive for over a minute while the emulation thread was idle; the cause is unknown and may have been the test harness.
-- **The LisaEm centring and pointer patch.** The measurements above were on a virtual 1024 × 768 display. I later built and ran the patch from the `pi4-lisa-fixes` branch on this Pi 5 with the iPad 3/4 panel and confirmed Fill mode. I did **not** re-check the pointer at the top and bottom picture edges, Fit to Window, or clicks in the margins.
 - **75 Hz, Previous at native, and the kernel `video=` route** were not tested on this build.
 - **Pi 4 and LinApple, elsewhere.** On 2026-11-23 I ran the `lisa-mini-pi` setup from a blank card on a separate 2 GB Pi 4 (Raspberry Pi OS Lite, on the bench, not in this case or on this panel). All five systems, LinApple included, launched and worked. A Lisa disk image that had already been installed elsewhere needed its hardware identity copied over (LisaEm Error 10738): see the `lisa-mini-pi` docs. That says nothing about a Pi 4 in this case.
-- **LisaEm speed menu.** On a Pi 4, changing the emulated CPU speed from the menu can freeze the window for a while before it recovers. I saw it on both the old and the merged builds and don't know the cause. I did not measure it on the Pi 5.
 
 ## Reading the same numbers on your own build
 
